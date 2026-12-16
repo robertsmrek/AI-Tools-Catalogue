@@ -1448,5 +1448,19 @@
 			"Translation"
 		],
 		"free": true
+	},
+	{
+		"id": 160,
+		"url": "https://github.com/healthvietnam/healthvietnam.com",
+		"name": "Health Vietnam",
+		"description": "Open 15-language evidence-based health reference library, 5 installable Agent Skills (SKILL.md), zero-auth Remote MCP server, and 16 core (41 total) browser-private clinical and nutrition calculators.",
+		"useCase": "Academia",
+		"tags": [
+			"Healthcare",
+			"MCP",
+			"Skills",
+			"Open Data"
+		],
+		"free": true
 	}
 ]
